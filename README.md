@@ -4,6 +4,13 @@
 3. Add Clerk
 4. Prisma database
    1. add fix for hotreload
+5. Aceternaty UI 
+   1. wavy background
+   2. 
+
+
+## Deployment
+1. railway
 
 ## Complete 
-1hr 6mins
+2hr 16mins
