@@ -4,7 +4,7 @@ import { Button } from "./ui/button";
 import { SidebarTrigger } from "./ui/sidebar";
 import { cn } from "@/lib/utils";
 
-export default function PageHeader({
+export function PageHeader({
   title,
   className,
 }: {
