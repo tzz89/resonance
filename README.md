@@ -6,11 +6,14 @@
    1. add fix for hotreload
 5. Aceternaty UI 
    1. wavy background
-   2. 
+6. tanstack react form
+   1. in a context way to get fields from multiple components
+7. chatterbox tts
 
 
 ## Deployment
 1. railway
 
 ## Complete 
-2hr 16mins
+4hr 18mins
+`
