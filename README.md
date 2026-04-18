@@ -9,6 +9,18 @@
 6. tanstack react form
    1. in a context way to get fields from multiple components
 7. chatterbox tts
+8. cloudflare R2
+   1. @aws-sdk/client-s3 @aws-sdk/s3-request-presigner
+
+## Tanstack form
+1. install library
+2. create a hook file use-app-form # creating useAppform and AppFormcContext
+3. create wrapper component eg text-to-speech-form
+4. useTypedAppFormContext to get form in multiple component **within the descendance of wrapper component in 3
+5. useStore of get form fields 
+
+
+
 
 
 ## Deployment
