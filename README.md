@@ -11,6 +11,11 @@
 7. chatterbox tts
 8. cloudflare R2
    1. @aws-sdk/client-s3 @aws-sdk/s3-request-presigner
+   2. presigner is for logging in
+9. avatar generation  https://www.dicebear.com/how-to-use/js-library/
+   1.  @dicebear/collection
+   2.  @dicebear/core
+
 
 ## Tanstack form
 1. install library
@@ -27,5 +32,5 @@
 1. railway
 
 ## Complete 
-4hr 18mins
+6hr 05mins
 `

@@ -1,10 +1,8 @@
 import { z } from "zod";
 import { baseProcedure, createTRPCRouter } from "../init";
+import { voiceRouter } from "./voices";
 export const appRouter = createTRPCRouter({
-  health: baseProcedure.query(async () => {
-    await new Promise((resolve) => setTimeout(resolve, 2000));
-    return { status: "ok" };
-  }),
+  voices: voiceRouter,
 });
 // export type definition of API
 export type AppRouter = typeof appRouter;
